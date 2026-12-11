@@ -1,11 +1,11 @@
 {
   "latest": {
-    "version": "2.2.3.1",
-    "file": "TeslaWrist-v2.2.3.1.apk",
-    "fileName": "TeslaWrist-v2.2.3.1.apk",
+    "version": "2.2.3.2",
+    "file": "TeslaWrist-v2.2.3.2.apk",
+    "fileName": "TeslaWrist-v2.2.3.2.apk",
     "sizeBytes": 4364084,
-    "sha256": "1220903663ee3584307ae9f07d0c477b36b64a3e101f2dc2c3720cc23806d8a8",
+    "sha256": "e6b4673dae8d048cd3c68576b5011b18f95a473d2e2c67584333f2e4e5b6db3b",
     "platform": "Android 8.1+ / WearOS",
-    "updatedAt": "2026-12-11T14:55:39Z"
+    "updatedAt": "2026-12-11T15:33:44Z"
   }
 }
