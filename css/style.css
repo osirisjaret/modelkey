@@ -892,7 +892,20 @@ details.is-open summary { color: var(--green); }
 }
 .qr-btn:active { transform: scale(0.96); }
 /* 二维码入口已从顶部导航移到下载板块，尺寸与主下载按钮（61.59px 高）对齐 */
-.dl-actions .qr-btn { width: 58px; height: 58px; border-radius: 16px; }
+/* 宽度改由内容撑开：文字「打赏作者」在左、二维码图标在右 */
+.dl-actions .qr-btn {
+  width: auto;
+  /* 高度跟随同行最高的「下载 APK」按钮（当前 61.59px），严格等高 */
+  align-self: stretch;
+  height: auto;
+  padding: 0 24px;
+  gap: 12px;
+  border-radius: 16px;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
 .dl-actions .qr-btn svg { width: 26px; height: 26px; }
 
 .donate-modal {
@@ -1166,6 +1179,8 @@ body.donate-lock { overflow: hidden; }
   .dl-meta { gap: 16px; margin: 24px 0; padding: 18px 0; }
   /* 二维码按钮与下载按钮同一行，下载按钮不再拉满整行 */
   .dl-actions .btn { width: auto; }
+  /* 窄屏收紧打赏按钮的左右留白与字号，保证两按钮同行不换行、不越出屏幕 */
+  .dl-actions .qr-btn { padding: 0 16px; gap: 10px; font-size: 14.5px; }
   .history { padding: 22px 20px 8px; }
 
   .faq-list summary { font-size: 14.5px; padding: 18px 2px; }
