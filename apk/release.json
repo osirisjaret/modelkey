@@ -1,11 +1,11 @@
 {
   "latest": {
-    "version": "2.2.3.7",
-    "file": "ModelKey-2.2.3.7.apk",
-    "fileName": "ModelKey-2.2.3.7.apk",
-    "sizeBytes": 4380468,
-    "sha256": "c74f82acdc8ad6523f9b571c0fd4590440f77b534cc57684ea31bdd44668bf2c",
+    "version": "2.2.4.0",
+    "file": "ModelKey-v2.2.4.0.apk",
+    "fileName": "ModelKey-v2.2.4.0.apk",
+    "sizeBytes": 4380472,
+    "sha256": "9a022aba9e302d8d609abdf84c54e5f1b0041ec6625b0a13d3a79f554c57681b",
     "platform": "Android 8.1+ / WearOS",
-    "updatedAt": "2026-12-30T03:11:03Z"
+    "updatedAt": "2026-12-30T05:54:57Z"
   }
 }
